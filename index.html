@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda de Tareas Premium</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Pantalla de bienvenida con efectos especiales -->
+    <div class="welcome-screen" id="welcomeScreen">
+        <div class="light-beam"></div>
+        <div class="floating-particles" id="particlesContainer"></div>
+        <h1 class="main-title">Agenda de Tareas</h1>
+        <p class="subtitle">Organiza tu día de manera espectacular</p>
+        <button class="start-button glowing-element" id="startButton">
+            <i class="fas fa-plus"></i> Agregar Tu Primera Tarea
+        </button>
+    </div>
+
+    <!-- Contenedor principal de la aplicación -->
+    <div class="app-container" id="appContainer">
+        <header class="app-header">
+            <h1 class="app-title">Mi Agenda de Tareas</h1>
+            <p>Gestiona tus actividades diarias con estilo</p>
+        </header>
+
+        <!-- Panel para agregar tareas -->
+        <section class="add-task-panel">
+            <h2 class="panel-title">
+                <i class="fas fa-tasks"></i> Nueva Tarea
+            </h2>
+            <div class="input-group">
+                <input type="text" class="task-input" id="taskInput" placeholder="¿Qué necesitas hacer?">
+                <input type="date" class="date-input" id="taskDate">
+                <button class="add-btn" id="addTaskBtn">
+                    <i class="fas fa-plus"></i> Agregar
+                </button>
+            </div>
+        </section>
+
+        <!-- Lista de tareas -->
+        <section class="tasks-container">
+            <div class="tasks-header">
+                <h2 class="section-title">Tus Tareas</h2>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">Todas</button>
+                    <button class="filter-btn" data-filter="pending">Pendientes</button>
+                    <button class="filter-btn" data-filter="completed">Completadas</button>
+                </div>
+            </div>
+            
+            <ul class="tasks-list" id="tasksList"></ul>
+            
+            <div class="empty-state" id="emptyState">
+                <div class="empty-icon">
+                    <i class="fas fa-clipboard-list"></i>
+                </div>
+                <p>No hay tareas registradas</p>
+                <p>¡Agrega tu primera tarea!</p>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
